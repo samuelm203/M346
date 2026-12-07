@@ -44,11 +44,4 @@ func main() {
 	var boiling Celsius = 100.0
 	fmt.Println(boiling.ConvertToFahrenheit())                    // 212
 	fmt.Println(boiling.ConvertToFahrenheit().ConvertToCelsius()) // 100
-
-	// Zusatzfrage: Die Methoden-Notation finde ich übersichtlicher, weil man
-	// die Aufrufe von links nach rechts lesen kann statt von innen nach aussen.
-	fmt.Println(convertFahrenheitToCelsius(convertCelsiusToFahrenheit(23.0))) // 23.000000000000004
-
-	var c Celsius = 23
-	fmt.Println(c.ConvertToFahrenheit().ConvertToCelsius()) // 23.000000000000004
 }
