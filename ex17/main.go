@@ -22,26 +22,26 @@ func (f Fahrenheit) ConvertToCelsius() Celsius {
 }
 
 func main() {
-	var first = convertCelsiusToFahrenheit(23.0)  // 73.4
-	var second = convertCelsiusToFahrenheit(0.0)  // 32
-	var third = convertCelsiusToFahrenheit(100.0) // 212
+	var first = convertCelsiusToFahrenheit(23.0)
+	var second = convertCelsiusToFahrenheit(0.0)
+	var third = convertCelsiusToFahrenheit(100.0)
 	fmt.Println(first, second, third)
 
-	fmt.Println(convertFahrenheitToCelsius(first))  // 23.000000000000004
-	fmt.Println(convertFahrenheitToCelsius(second)) // 0
-	fmt.Println(convertFahrenheitToCelsius(third))  // 100
+	fmt.Println(convertFahrenheitToCelsius(first))
+	fmt.Println(convertFahrenheitToCelsius(second))
+	fmt.Println(convertFahrenheitToCelsius(third))
 
 	var cozy Celsius = 23.0
-	fmt.Println(cozy.ConvertToFahrenheit()) // 73.4
+	fmt.Println(cozy.ConvertToFahrenheit())
 
 	var cold Fahrenheit = 15.3
-	fmt.Println(cold.ConvertToCelsius()) // -9.277777777777779
+	fmt.Println(cold.ConvertToCelsius())
 
 	var freezing Celsius = 0.0
-	fmt.Println(freezing.ConvertToFahrenheit())                    // 32
-	fmt.Println(freezing.ConvertToFahrenheit().ConvertToCelsius()) // 0
+	fmt.Println(freezing.ConvertToFahrenheit())
+	fmt.Println(freezing.ConvertToFahrenheit().ConvertToCelsius())
 
 	var boiling Celsius = 100.0
-	fmt.Println(boiling.ConvertToFahrenheit())                    // 212
-	fmt.Println(boiling.ConvertToFahrenheit().ConvertToCelsius()) // 100
+	fmt.Println(boiling.ConvertToFahrenheit())
+	fmt.Println(boiling.ConvertToFahrenheit().ConvertToCelsius())
 }
